@@ -81,4 +81,4 @@ An end-to-end data analytics initiative — transforming raw cement plant operat
 
 ## 📄 Presentation
 
-The complete slide deck detailing the methodology, visualizations, and findings is available in the [`presentation/`](./presentation/) directory.
+The complete slide deck detailing the methodology, visualizations, and findings is available in the directory.
