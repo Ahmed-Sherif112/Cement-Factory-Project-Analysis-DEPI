@@ -1,8 +1,6 @@
-# Cement-Factory-Project-Analysis-DEPI
-End-to-end data analytics &amp; business intelligence project for a Cement Factory (DEPI Graduation Project).
 # Cement Factory Project Analysis — DEPI Graduation Project
 
-An end-to-end data analytics initiative — transforming raw cement plant operational data into clear, interactive dashboards and decision-ready business intelligence[cite: 1].
+An end-to-end data analytics initiative — transforming raw cement plant operational data into clear, interactive dashboards and decision-ready business intelligence.
 
 ---
 
@@ -10,9 +8,9 @@ An end-to-end data analytics initiative — transforming raw cement plant operat
 
 | Team Member | Role & Key Contributions[cite: 1] |
 | :--- | :--- |
-| **Ahmed Sherif Mahfouz**[cite: 1] | Python Data Cleaning, 2 Excel Dashboards, Presentation Design[cite: 1] |
-| **Mohammed Abdelnasser**[cite: 1] | Excel Data Cleaning, Python Dashboard, 2 Tableau Dashboards[cite: 1] |
-| **Youssif Khairy**[cite: 1] | Data Acquisition, 3 Power BI Dashboards[cite: 1] |
+| **Ahmed Sherif Mahfouz** | Python Data Cleaning, 2 Excel Dashboards, Presentation Design. |
+| **Mohammed Abdelnasser** | Excel Data Cleaning, Python Dashboard, 2 Tableau Dashboards. |
+| **Youssif Khairy** | Data Acquisition, 3 Power BI Dashboards. |
 
 ---
 
