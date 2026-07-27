@@ -6,7 +6,7 @@ An end-to-end data analytics initiative — transforming raw cement plant operat
 
 ## 👥 Meet the Team
 
-| Team Member | Role & Key Contributions[cite: 1] |
+| Team Member | Role & Key Contributions |
 | :--- | :--- |
 | **Ahmed Sherif Mahfouz** | Python Data Cleaning, 2 Excel Dashboards, Presentation Design. |
 | **Mohammed Abdelnasser** | Excel Data Cleaning, Python Dashboard, 2 Tableau Dashboards. |
@@ -16,47 +16,47 @@ An end-to-end data analytics initiative — transforming raw cement plant operat
 
 ## 🔄 Project Pipeline
 
-1. **Data Collection**: Raw operational dataset sourced directly from plant operations[cite: 1].
-2. **Cleaning & Prep**: Data preprocessing & restructuring via Python & Excel[cite: 1].
-3. **Exploration**: Pattern discovery & operational validation[cite: 1].
-4. **Visualization**: 7 interactive dashboards built across 4 BI tools[cite: 1].
-5. **Forecasting**: Trend analysis, time-series forecasting, & strategic business recommendations[cite: 1].
+1. **Data Collection**: Raw operational dataset sourced directly from plant operations.
+2. **Cleaning & Prep**: Data preprocessing & restructuring via Python & Excel.
+3. **Exploration**: Pattern discovery & operational validation.
+4. **Visualization**: 7 interactive dashboards built across 4 BI tools.
+5. **Forecasting**: Trend analysis, time-series forecasting, & strategic business recommendations.
 
 ---
 
 ## 🛠️ Tools & Technologies Used
 
-* **Languages**: Python (Pandas, NumPy, Matplotlib, Seaborn)[cite: 1]
+* **Languages**: Python (Pandas, NumPy, Matplotlib, Seaborn)
 * **Business Intelligence & Dashboards**:
-  * **Power BI**: Executive Summary, Product & Pricing Analysis, Operations & Logistics[cite: 1]
-  * **Tableau**: Interactive Production Trends & Financial Performance dashboards[cite: 1]
-  * **Excel**: Operations & Volume Dashboard, Pricing & Margin Intelligence[cite: 1]
-  * **Python**: Dynamic code-driven plant analytics dashboard[cite: 1]
+  * **Power BI**: Executive Summary, Product & Pricing Analysis, Operations & Logistics
+  * **Tableau**: Interactive Production Trends & Financial Performance dashboards
+  * **Excel**: Operations & Volume Dashboard, Pricing & Margin Intelligence
+  * **Python**: Dynamic code-driven plant analytics dashboard
 
 ---
 
 ## 📊 Dashboards Showcase
 
-### 1. Power BI Dashboards (3 Reports)[cite: 1]
-* **Executive Summary**: High-level KPIs, Revenue vs Cost, and Net Profit Margin[cite: 1].
-* **Product & Pricing Analysis**: Deep dive into product mix, margin spread, and top performers[cite: 1].
-* **Operations & Logistics**: Daily shipping trends, dispatch efficiency, and bulk vs packed distribution[cite: 1].
+### 1. Power BI Dashboards (3 Reports)
+* **Executive Summary**: High-level KPIs, Revenue vs Cost, and Net Profit Margin.
+* **Product & Pricing Analysis**: Deep dive into product mix, margin spread, and top performers.
+* **Operations & Logistics**: Daily shipping trends, dispatch efficiency, and bulk vs packed distribution.
 
-### 2. Excel Dashboards (2 Reports)[cite: 1]
-* **Operations & Volume**: Production throughput, daily/weekly packing metrics[cite: 1].
-* **Pricing & Margin Intelligence**: Product pricing structures, quarterly profit share, and cost analysis[cite: 1].
+### 2. Excel Dashboards (2 Reports)
+* **Operations & Volume**: Production throughput, daily/weekly packing metrics.
+* **Pricing & Margin Intelligence**: Product pricing structures, quarterly profit share, and cost analysis.
 
-### 3. Tableau & Python Dashboards[cite: 1]
-* **Tableau**: Monthly revenue trends, financial distribution, and product profitability[cite: 1].
-* **Python**: Programmatic real-time plant metric visualizer[cite: 1].
+### 3. Tableau & Python Dashboards
+* **Tableau**: Monthly revenue trends, financial distribution, and product profitability.
+* **Python**: Programmatic real-time plant metric visualizer.
 
 ---
 
-## 💡 Key Business Insights & Recommendations[cite: 1]
+## 💡 Key Business Insights & Recommendations
 
-* **Data Standardization**: Standardize operational data collection at source and automate cleaning pipelines to eliminate manual overhead[cite: 1].
-* **Unified Platform**: Transition towards a unified BI architecture for real-time decision making[cite: 1].
-* **Product Focus**: Prioritize top-performing products (e.g., Type 3) to optimize overall margin spread[cite: 1].
+* **Data Standardization**: Standardize operational data collection at source and automate cleaning pipelines to eliminate manual overhead.
+* **Unified Platform**: Transition towards a unified BI architecture for real-time decision making.
+* **Product Focus**: Prioritize top-performing products (e.g., Type 3) to optimize overall margin spread.
 
 ---
 
@@ -81,4 +81,4 @@ An end-to-end data analytics initiative — transforming raw cement plant operat
 
 ## 📄 Presentation
 
-The complete slide deck detailing the methodology, visualizations, and findings is available in the [`presentation/`](./presentation/) directory[cite: 1].
+The complete slide deck detailing the methodology, visualizations, and findings is available in the [`presentation/`](./presentation/) directory.
